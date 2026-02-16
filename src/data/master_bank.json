@@ -1,0 +1,268 @@
+[
+
+    {
+      "SL": 1,
+      "Topic": "Basic Electrical",
+      "Question": "পরিবাহীর রেজিস্ট্যান্স পরিবাহীর দৈর্ঘ্যের সাথে কিভাবে পরিবর্তিত হয়?",
+      "Option A": "সমানুপাতিক",
+      "Option B": "বর্গানুপাতিক",
+      "Option C": "ব্যস্তানুপাতিক",
+      "Option D": "অপরিবর্তিত",
+      "Correct Answer": "A",
+      "Description": "R = ρ(L/A) সূত্রানুসারে দৈর্ঘ্য বাড়লে রোধ বাড়ে"
+    },
+    {
+      "SL": 2,
+      "Topic": "Basic Electrical",
+      "Question": "নিচের কোনটির উপর রেজিস্ট্যান্সের মান নির্ভর করে না?",
+      "Option A": "দৈর্ঘ্য",
+      "Option B": "প্রস্থচ্ছেদ",
+      "Option C": "উষ্ণতা",
+      "Option D": "আকার",
+      "Correct Answer": "D",
+      "Description": "রেজিস্ট্যান্স পদার্থে দৈর্ঘ্য ও প্রস্থচ্ছেদের উপর নির্ভর করে"
+    },
+    {
+      "SL": 3,
+      "Topic": "Basic Electrical",
+      "Question": "১ কিলোওয়াট-ঘন্টা (1 kWh) কত জুলের সমান?",
+      "Option A": "3.6x10^5",
+      "Option B": "36x10^5",
+      "Option C": "3000",
+      "Option D": "3600",
+      "Correct Answer": "B",
+      "Description": "1000W x 3600s = 3.6 Mega Joule."
+    },
+    {
+      "SL": 4,
+      "Topic": "Basic Electrical",
+      "Question": "নিচের কোনটি নেগেটিভ টেম্পারেচার কো-এফিসিয়েন্ট (NTC) পদার্থ?",
+      "Option A": "তামা",
+      "Option B": "ইলেকট্রোলাইটস",
+      "Option C": "অ্যালুমিনিয়াম",
+      "Option D": "রূপা",
+      "Correct Answer": "B",
+      "Description": "সেমিকন্ডাক্টর ও ইলেকট্রোলাইট তাপমাত্রা বাড়লে রোধ কমে"
+    },
+    {
+      "SL": 5,
+      "Topic": "Electronics",
+      "Question": "সেমিকন্ডাক্টর পদার্থের ভ্যালেন্স ইলেকট্রন সংখ্যা কত হয়?",
+      "Option A": "২টি",
+      "Option B": "৪টি",
+      "Option C": "৮টি",
+      "Option D": "১০টি",
+      "Correct Answer": "B",
+      "Description": "সিলিকন বা জার্মেনিয়াম এর শেষ কক্ষপথে ৪টি ইলেকট্রন থাকে"
+    },
+    {
+      "SL": 6,
+      "Topic": "AC Machine",
+      "Question": "অল্টারনেটর এর রেটিং প্রকাশ করা হয় কোন এককে?",
+      "Option A": "KW",
+      "Option B": "KVAR",
+      "Option C": "KVA",
+      "Option D": "HP",
+      "Correct Answer": "C",
+      "Description": "ট্রান্সফরমার ও অল্টারনেটর KVA-তে রেটিং করা হয়"
+    },
+    {
+      "SL": 7,
+      "Topic": "AC Machine",
+      "Question": "৪-পোল ও ৫০ হার্টজ ফ্রিকোয়েন্সি সম্পন্ন মোটরের সিনক্রোনাস স্পিড কত?",
+      "Option A": "1000 RPM",
+      "Option B": "1500 RPM",
+      "Option C": "3000 RPM",
+      "Option D": "750 RPM",
+      "Correct Answer": "B",
+      "Description": "Ns = 120f / P সূত্র ব্যবহার করে পাওয়া যায়"
+    },
+    {
+      "SL": 8,
+      "Topic": "Power System",
+      "Question": "ট্রান্সমিশন লাইনের 'স্কিন ইফেক্ট' কিসের উপর নির্ভর করে?",
+      "Option A": "ফ্রিকোয়েন্সি",
+      "Option B": "ভোল্টেজ",
+      "Option C": "কারেন্ট",
+      "Option D": "পাওয়ার ফ্যাক্টর",
+      "Correct Answer": "A",
+      "Description": "ফ্রিকোয়েন্সি বাড়লে স্কিন ইফেক্ট বাড়ে"
+    },
+    {
+      "SL": 10,
+      "Topic": "Distribution",
+      "Question": "বাংলাদেশে ডিস্ট্রিবিউশন লাইনের স্ট্যান্ডার্ড ভোল্টেজ কত?",
+      "Option A": "11 KV",
+      "Option B": "132 KV",
+      "Option C": "230 KV",
+      "Option D": "400 KV",
+      "Correct Answer": "A",
+      "Description": "প্রাইমারি ডিস্ট্রিবিউশন সাধারণত ১১ কেভি ভোল্টেজে হয়"
+    },
+    {
+      "SL": 11,
+      "Topic": "ICT",
+      "Question": "বাইনারি ১০১১ এর দশমিক মান কত?",
+      "Option A": "7",
+      "Option B": "8",
+      "Option C": "9",
+      "Option D": "10",
+      "Correct Answer": "C",
+      "Description": "(1x8)+(0x4)+(0x2)+(1x1) = 9"
+    },
+    {
+      "SL": 13,
+      "Topic": "ICT",
+      "Question": "OSI মডেলের মোট কয়টি লেয়ার থাকে?",
+      "Option A": "5",
+      "Option B": "7",
+      "Option C": "8",
+      "Option D": "4",
+      "Correct Answer": "B",
+      "Description": "নেটওয়ার্কিং এর OSI মডেলে ৭টি লেয়ার থাকে"
+    },
+    {
+      "SL": 15,
+      "Topic": "Telecom",
+      "Question": "সিম (SIM) কার্ডের পূর্ণরূপ কী?",
+      "Option A": "Sub. Identity Module",
+      "Option B": "Sys. Info Module",
+      "Option C": "Sub. Memory",
+      "Option D": "Sec. Identity",
+      "Correct Answer": "A",
+      "Description": "Subscriber Identity Module"
+    },
+    {
+      "SL": 23,
+      "Topic": "Electronics",
+      "Question": "ট্রানজিস্টরের তিনটি টার্মিনালের নাম কী?",
+      "Option A": "E, B, C",
+      "Option B": "G, S, D",
+      "Option C": "A, K, G",
+      "Option D": "P, N, P",
+      "Correct Answer": "A",
+      "Description": "Emitter, Base, Collector"
+    },
+    {
+      "SL": 26,
+      "Topic": "Basic Electrical",
+      "Question": "কার্শফের কারেন্ট সূত্র (KCL) নিচের কোনটির সাথে সম্পর্কিত?",
+      "Option A": "চার্জ",
+      "Option B": "শক্তি",
+      "Option C": "ভর",
+      "Option D": "তাপমাত্রা",
+      "Correct Answer": "A",
+      "Description": "কোনো নোডে আগত ও নির্গত কারেন্টের বীজগাণিতিক যোগফল শূন্য"
+    },
+    {
+      "SL": 34,
+      "Topic": "Telecom",
+      "Question": "ব্লুটুথ কোন ধরণের নেটওয়ার্কের উদাহরণ?",
+      "Option A": "LAN",
+      "Option B": "WAN",
+      "Option C": "PAN",
+      "Option D": "MAN",
+      "Correct Answer": "C",
+      "Description": "Personal Area Network (PAN)"
+    },
+    {
+      "SL": 39,
+      "Topic": "ICT",
+      "Question": "১ গিগাবাইট (1 GB) সমান কত মেগাবাইট?",
+      "Option A": "৫১২ MB",
+      "Option B": "১০২৪ MB",
+      "Option C": "২০০০ MB",
+      "Option D": "১০০০ MB",
+      "Correct Answer": "B",
+      "Description": "কম্পিউটার মেমোরি অনুযায়ী ১০২৪ মেগাবাইটে ১ গিগাবাইট"
+    },
+    {
+      "SL": 45,
+      "Topic": "ICT",
+      "Question": "নিচের কোনটি কম্পিউটারের অস্থায়ী মেমোরি?",
+      "Option A": "RAM",
+      "Option B": "HDD",
+      "Option C": "SSD",
+      "Option D": "Pendrive",
+      "Correct Answer": "A",
+      "Description": "RAM একটি ভোলাটাইল বা অস্থায়ী মেমোরি"
+    },
+    {
+      "SL": 55,
+      "Topic": "ICT",
+      "Question": "URL এর পূর্ণরূপ কী?",
+      "Option A": "Uniform Resource Locator",
+      "Option B": "User Radio Link",
+      "Option C": "Unity Real Location",
+      "Option D": "কোনটিই নয়",
+      "Correct Answer": "A",
+      "Description": "ওয়েব অ্যাড্রেসকে URL বলা হয়"
+    },
+    {
+      "SL": 60,
+      "Topic": "ICT",
+      "Question": "RAM এর পূর্ণরূপ কী?",
+      "Option A": "Read Access Memory",
+      "Option B": "Random Access Memory",
+      "Option C": "Real Active Memory",
+      "Option D": "কোনটিই নয়",
+      "Correct Answer": "B",
+      "Description": "এটি একটি ভোলাটাইল মেমোরি"
+    },
+    {
+      "SL": 63,
+      "Topic": "Electronics",
+      "Question": "SCR এর পূর্ণরূপ কী?",
+      "Option A": "Silicon Coded Rectifier",
+      "Option B": "Silicon Controlled Rectifier",
+      "Option C": "Solar Cell Rectifier",
+      "Option D": "কোনটিই নয়",
+      "Correct Answer": "B",
+      "Description": "এটি একটি থাইরিস্টর ফ্যামিলির ডিভাইস"
+    },
+    {
+      "SL": 66,
+      "Topic": "Basic Electrical",
+      "Question": "১ হর্সপাওয়ার (1 HP) কত ওয়াটের সমান?",
+      "Option A": "৭৪৬ ওয়াট",
+      "Option B": "৫৫০ ওয়াট",
+      "Option C": "১০০০ ওয়াট",
+      "Option D": "৭৩৫ ওয়াট",
+      "Correct Answer": "A",
+      "Description": "ব্রিটিশ পদ্ধতিতে ১ হর্সপাওয়ার = ৭৪৬ ওয়াট"
+    },
+    {
+      "SL": 74,
+      "Topic": "Power System",
+      "Question": "লোড ফ্যাক্টর কী?",
+      "Option A": "গড় লোড / পিক লোড",
+      "Option B": "পিক লোড / গড় লোড",
+      "Option C": "গড় লোড / মোট লোড",
+      "Option D": "কোনটিই নয়",
+      "Correct Answer": "A",
+      "Description": "Average Load / Peak Load এর অনুপাত"
+    },
+    {
+      "SL": 90,
+      "Topic": "ICT",
+      "Question": "ইমেইল এর পূর্ণরূপ কী?",
+      "Option A": "Easy Mail",
+      "Option B": "Electronic Mail",
+      "Option C": "Electrical Mail",
+      "Option D": "Efficient Mail",
+      "Correct Answer": "B",
+      "Description": "ইলেকট্রনিক চিঠিপত্র আদান প্রদানের মাধ্যম"
+    },
+    {
+      "SL": 100,
+      "Topic": "ICT",
+      "Question": "এইচটিএমএল (HTML) এর মূল ট্যাগ কোনটি?",
+      "Option A": "<body>",
+      "Option B": "<head>",
+      "Option C": "<html>",
+      "Option D": "<title>",
+      "Correct Answer": "C",
+      "Description": "HTML ফাইলের শুরুতে ও শেষে এই ট্যাগ থাকে"
+    }
+
+  ]
